@@ -4,7 +4,7 @@ WanderLust is a full-stack web application inspired by Airbnb that allows users 
 
 The application includes user authentication, image uploads, reviews, and interactive maps to provide a complete property discovery experience.
 
-**Live Demo:** https://wanderlust-5w9j.onrender.com
+**Live Demo:** https://wanderlust-5w9j.onrender.com/listings
 
 **GitHub Repository:** https://github.com/akash8843/WanderLust
 
