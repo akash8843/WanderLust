@@ -138,7 +138,7 @@ WanderLust/
 
 The application is deployed on Render and uses MongoDB Atlas for its production database.
 
-**Live Application:** https://wanderlust-5w9j.onrender.com
+**Live Application:** https://wanderlust-5w9j.onrender.com/listings
 
 ## 👨‍💻 Author
 
